@@ -2,64 +2,165 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+    <div className="bg-[#354550] py-10 text-white overflow-hidden">
+      <div className="container">
+        <div className="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h1 className="text-3xl lg:text-5xl font-bold fade-in-up">Welcome to BMS School</h1>
+            <h1 className="text-2xl lg:text-2xl fade-in-up">Shaping Bright Minds for a Better Tomorrow</h1>
+            <p className="mt-4 fade-in-up">Located in [Sample City, India] — accessible and student-friendly campus.</p>
+          </div>
+          <div className="h-64 flex items-center justify-center fade-in-up">
+             <img src="/images/Group 47.png" className="max-w-full max-h-full object-contain" alt="Welcome to BMS School" />
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </div>
     </div>
+    {/* about section */}{" "}
+    <section className="mt-8">
+      <div className="container">
+        <div className="grid lg:grid-cols-2 items-center gap-2">
+           <div><h1 className="text-3xl font-bold fade-in-up">Who We Are</h1>
+              <p className="fade-in-up">At BMS School, we believe education is more than academics. We nurture confidence, discipline, and values to prepare students for life.</p>
+               <p className="fade-in-up">Our school provides a safe and supportive environment.
+                  where every child can discover their true potential. BMS School balances knowledge with character.</p>
+               <p className="fade-in-up">Founded on the belief that every child is unique, BMS School offers opportunities for growth through academics, sports, and the arts.
+                Education is not limited to books. At BMS School, we inspire creativity, leadership, and social responsibilit</p>
+               </div>
+           <div  className="flex items-center justify-center fade-in-up">
+            {/*second img*/}
+            <img src="/images/about3men.png" className="w-full h-auto max-h-[400px] object-contain block" alt="Who We Are" /></div>
+        </div>
+      </div>
+    </section>
+    {/* services section */}
+    <section>
+  <div className="fade-in-up">
+       <img src="/images/3men.png"className="fluid w-full h-full object-cover mt-8"/>
+  </div>
+    </section>
+    <section>
+            <div className="container my-[50px]">
+        <div className="grid md:grid-cols-3 items-center gap-4">
+          <div className="h-[3px] bg-[#354550] fade-in-up"></div>
+          <div className="text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#354550] fade-in-up">
+              Our Achievements
+            </h2>
+          </div>
+          <div className="h-[3px] bg-[#354550] fade-in-up"></div>
+        </div>
+            </div>
+    </section>
+    <section>
+        <div className="container mt-[80px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-20 gap-y-10 max-w-4xl mx-auto px-5">
+            {/* Card 1 */}
+            <div className="md:mt-[80px] border-[4px] border-[#4885AF] rounded-lg shadow-lg text-center overflow-hidden flex flex-col h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl fade-in-up">
+              <div className="bg-white p-6 flex-1 flex items-center justify-center">
+                <Image
+                  src="/images/sri.png" // अपनी इमेज का पाथ यहाँ बदलें
+                  alt="Card Image 1"
+                  width={100}
+                  height={100}
+                  className="mx-auto rounded-full"
+                />
+              </div>
+              <div className="bg-[#EAF4FF] p-6 flex-1 flex flex-col justify-center">
+                <h1 className="text-xl font-semibold text-[#354550] mb-2"> Academic Excellence</h1>
+                <p className="text-gray-600 text-sm">Consistently achieving top results in board examinations and academic competitions.</p>
+              </div>
+            </div>
+
+            {/* Card 2 */}
+            <div className="border-[4px] border-[#4885AF] rounded-lg shadow-lg text-center overflow-hidden flex flex-col h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl fade-in-up">
+              <div className="bg-[#354550] p-6 flex-1 flex items-center justify-center">
+                <div className="bg-white p-2 rounded-full inline-flex">
+                  <Image
+                    src="/images/trophy (1).png" // अपनी इमेज का पाथ यहाँ बदलें
+                    alt="Card Image 2"
+                    width={100}
+                    height={100}
+                    className="mx-auto rounded-full width-[100%]"
+                  />
+                </div>
+              </div>
+              <div className="bg-[#EAF4FF] p-6 flex-1 flex flex-col justify-center">
+                <h1 className="text-xl font-semibold text-[#354550] mb-2">Innovation & Creativity</h1>
+                <p className="text-gray-600 text-sm">Consistently achieving top results in board examinations and academic competitions.</p>
+              </div>
+            </div>
+
+            {/* Card 3 */}
+            <div className="md:mt-[80px] border-[4px] border-[#4885AF] rounded-lg shadow-lg text-center overflow-hidden flex flex-col h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl fade-in-up">
+              <div className="bg-[#354550] p-6 flex-1 flex items-center justify-center">
+                <div className="bg-white p-2 rounded-full inline-flex">
+                  <Image
+                    src="/images/trophy (2).png" // अपनी इमेज का पाथ यहाँ बदलें
+                    alt="Card Image 3"
+                    width={100}
+                    height={100}
+                    className="mx-auto rounded-full width-[100%]"
+                  />
+                </div>
+              </div>
+              <div className="bg-[#EAF4FF] p-6 flex-1 flex flex-col justify-center">
+                <h1 className="text-xl font-semibold text-[#354550] mb-2">Sports Achievements</h1>
+                <p className="text-gray-600 text-sm">Consistently achieving top results in board examinations and academic competitions.</p>
+              </div>
+            </div>
+
+            {/* Card 4 */}
+            <div className="border-[4px] border-[#4885AF] rounded-lg shadow-lg text-center overflow-hidden flex flex-col h-full transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl fade-in-up">
+              <div className="bg-white p-6 flex-1 flex items-center justify-center">
+                <Image
+                  src="/images/group 48.png" // अपनी इमेज का पाथ यहाँ बदलें
+                  alt="Card Image 4"
+                  width={100}
+                  height={100}
+                  className="mx-auto rounded-full "
+                />
+              </div>
+              <div className="bg-[#EAF4FF] p-6 flex-1 flex flex-col justify-center">
+                <h1 className="text-xl font-semibold text-[#354550] mb-2"> Community Impact</h1>
+                <p className="text-gray-600 text-sm">Consistently achieving top results in board examinations and academic competitions.</p>
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+     <section className="mt-[60px] md:mt-[150px]">
+  <div className="fade-in-up">
+       <img src="/images/ourstaff.png"className="fluid w-full h-full object-cover mt-8"/>
+  </div>
+  <div className="mt-[30px] flex flex-col items-center font-bold text-3xl text-[#354550] fade-in-up">
+    <div className="w-fit">
+      <h1>Our Facilities</h1>
+      <hr className="h-[3px] bg-[#354550] border-0" />
+    </div>
+  </div>
+    </section>
+             <section>
+            <div className="container my-[50px]">
+        <div className="grid md:grid-cols-3 items-center gap-4">
+          <div className="h-[3px] bg-[#354550] fade-in-up"></div>
+          <div className="text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#354550] fade-in-up">
+              Our Achievements
+            </h2>
+          </div>
+          <div className="h-[3px] bg-[#354550] fade-in-up"></div>
+        </div>
+            </div>
+    </section>
+         <section>
+          <div className="container">
+                 <p className="fade-in-up pb-5">
+                     At BMS School, we provide modern classrooms equipped with smart boards to make learning interactive and engaging. Our well‑stocked library offers a wide range of books and digital resources for curious minds. Science and computer labs are designed to give students hands‑on experience with experiments and technology. A spacious playground encourages sports, fitness, and teamwork among children. The school also features an art and music room where creativity finds its true expression. Safe and hygienic drinking water facilities are available throughout the campus. We maintain a dedicated medical room to ensure health and safety for all students. Transportation services are reliable and secure, connecting students from different parts of the city. The school cafeteria serves nutritious meals to promote healthy eating habits. With these facilities, BMS School ensures a balanced environment where academics, activities, and well‑being go hand in hand.
+                 </p>
+                 </div>
+         </section>
+   </>
   );
 }
